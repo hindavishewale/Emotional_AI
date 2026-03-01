@@ -1,0 +1,12 @@
+# Models Directory
+
+Trained models will be saved here after training.
+
+## Files Generated:
+- `audio_mfcc_model.h5` - Audio emotion model (MFCC)
+- `audio_cnn_model.h5` - Audio emotion model (CNN)
+- `face_emotion_model.h5` - Face emotion model
+- `*.pkl` - Preprocessed data files
+- `*.png` - Training history plots
+
+**Note:** Model files are not included in the repository due to size. Train models using the provided scripts.

@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Datasets (too large for GitHub)
+dataset/
+fer2013/
+
+# Trained Models (too large for GitHub)
+models/*.pkl
+models/*.h5
+models/*.keras
+models/*.png
+
+# Keep models directory structure
+!models/.gitkeep
+
+# Temporary files
+temp_*
+*.wav
+*.mp3
+*.jpg
+*.jpeg
+*.png
+!assets/*.png
+!assets/*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment
+.env
+.venv
+
+# Streamlit
+.streamlit/
